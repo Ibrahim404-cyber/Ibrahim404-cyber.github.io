@@ -1,0 +1,74 @@
+[
+  {
+    "n": "WiFuX",
+    "i": "📡",
+    "d": "WPS/WPA2 security auditing toolkit for Android & Termux — Pixie Dust + PIN bruteforce, network scanner and structured session reports.",
+    "t": ["Python", "Android", "Security", "Termux", "Networking"],
+    "u": "https://github.com/Ibrahim404-cyber/WiFuX",
+    "l": "https://ibrahim404-cyber.github.io/WiFuX/",
+    "lang": "Python"
+  },
+  {
+    "n": "whatsapp-short-link",
+    "i": "💬",
+    "d": "Single-page WhatsApp Link Generator — ~200 country codes, IP auto-detect, pre-filled message, wa.link shortening and QR code output.",
+    "t": ["HTML", "CSS", "JavaScript", "Material Design 3"],
+    "u": "https://github.com/Ibrahim404-cyber/whatsapp-short-link",
+    "l": "https://ibrahim404-cyber.github.io/whatsapp-short-link/",
+    "lang": "HTML"
+  },
+  {
+    "n": "chatgpt-clone-free-api",
+    "i": "🤖",
+    "d": "Modern AI chat assistant with multimodal image input, Markdown rendering and syntax highlighting, backed by Vercel serverless functions.",
+    "t": ["HTML", "JavaScript", "Vercel", "AI", "Markdown"],
+    "u": "https://github.com/Ibrahim404-cyber/chatgpt-clone-free-api",
+    "l": "https://chatgpt-clone-free-api.vercel.app",
+    "lang": "HTML"
+  },
+  {
+    "n": "Free-Fire-UID-to-INFO",
+    "i": "🎯",
+    "d": "Extract player stats, ranks, guild and pet data from any Free Fire UID through the GameSkinbo API.",
+    "t": ["Python", "REST API", "Gaming"],
+    "u": "https://github.com/Ibrahim404-cyber/Free-Fire-UID-to-INFO",
+    "l": null,
+    "lang": "Python"
+  },
+  {
+    "n": "gg-space-clone",
+    "i": "🚀",
+    "d": "Personal-use Android game space clone built with Kotlin and Jetpack Compose.",
+    "t": ["Kotlin", "Jetpack Compose", "Android"],
+    "u": "https://github.com/Ibrahim404-cyber/gg-space-clone",
+    "l": null,
+    "lang": "Kotlin"
+  },
+  {
+    "n": "diamond-shop-cox",
+    "i": "💎",
+    "d": "Diamond shop ordering front-end for Cox's Bazar with a responsive UI and live product selection.",
+    "t": ["TypeScript", "Frontend", "E-commerce"],
+    "u": "https://github.com/Ibrahim404-cyber/diamond-shop-cox",
+    "l": null,
+    "lang": "TypeScript"
+  },
+  {
+    "n": "Browser-killer",
+    "i": "🧪",
+    "d": "Educational browser-crash payload exercising 20+ concurrency vectors — for authorised security testing and education only.",
+    "t": ["HTML", "Web Workers", "WebAssembly", "Research"],
+    "u": "https://github.com/Ibrahim404-cyber/Browser-killer",
+    "l": null,
+    "lang": "HTML"
+  },
+  {
+    "n": "SportsFire",
+    "i": "📺",
+    "d": "Sports live-streaming TV channel directory and player.",
+    "t": ["HTML", "CSS", "JavaScript"],
+    "u": "https://github.com/Ibrahim404-cyber/SportsFire",
+    "l": null,
+    "lang": "HTML"
+  }
+]
